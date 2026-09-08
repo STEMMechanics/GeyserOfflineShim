@@ -1,0 +1,7 @@
+name: GeyserOfflineShim
+version: '${project.version}'
+main: au.com.stemmechanics.geyserofflineshim.GeyserOfflineShim
+api-version: '1.20'
+depend: [Geyser-Spigot]
+authors: [STEMMechanics]
+description: Restores local Bedrock names for unsigned offline-mode logins.
